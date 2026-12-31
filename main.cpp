@@ -92,6 +92,8 @@ void quit_cb(Fl_Widget*, void*) {
 int main(int argc, char **argv)
 {
     win = new Fl_Double_Window(600, 400, "Note Taker");
+    Fl_PNG_Image *icon = new Fl_PNG_Image("NoteTaker.png");
+    win->icon(icon);
     int sb_w = 18;
     int menu_h = 28;
     int pad = 10;
